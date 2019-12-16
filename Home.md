@@ -50,5 +50,5 @@ Please have a look at the session schedule of the lightning talk slots. The ligh
 * Only one lightning talk per person/project/group per day
 * **PDF slides only**
 * Final time slot assignment **only if we receive your slides**. Please add slides at least one week before the event. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
-* Please also sign up for the lightning talk on [meetup.com](https://www.meetup.com/FOSSASIA-Singapore-Open-Technology-Meetup/events/258798747/) and invite your friends
+
 ***
